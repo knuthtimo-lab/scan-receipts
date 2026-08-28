@@ -1,0 +1,39 @@
+{
+  "name": "scan-receipts",
+  "version": "1.0.0",
+  "description": "Privacy-friendly CLI for parsing, validating, redacting, and exporting receipt OCR text.",
+  "type": "module",
+  "bin": {
+    "scan-receipts": "./bin/scan-receipts.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check bin/scan-receipts.js && node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "receipt",
+    "ocr",
+    "cli",
+    "csv",
+    "expense"
+  ],
+  "author": "Scan Receipts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/knuthtimo-lab/scan-receipts.git"
+  },
+  "homepage": "https://scan-receipts.app",
+  "bugs": {
+    "url": "https://github.com/knuthtimo-lab/scan-receipts/issues"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md"
+  ]
+}

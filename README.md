@@ -64,6 +64,16 @@ Example JSON output:
 
 The parser intentionally uses transparent heuristics rather than claiming accounting-grade accuracy. Always review extracted values before using them for bookkeeping or tax purposes.
 
+## Go beyond local OCR text
+
+This CLI is useful when OCR text already exists. For a complete workflow, Scan Receipts can process receipt photos and PDFs, let you review the extracted fields, and export the results:
+
+- Use the [OCR receipt scanner](https://scan-receipts.app/en/ocr-receipt-scanner) to extract merchants, dates, taxes, totals, and individual line items from images or PDFs.
+- Track and organize business spending with the [expense tracker for freelancers](https://scan-receipts.app/en/expense-tracker-freelancers).
+- Compare the focused workflow with a full expense suite in the [Expensify alternative](https://scan-receipts.app/en/expensify-alternative) guide.
+- For German bookkeeping workflows, see the [Lexoffice alternative for receipt scanning](https://scan-receipts.app/en/lexoffice-alternative).
+- Learn how to turn a photo into a spreadsheet in the [receipt-to-Excel guide](https://scan-receipts.app/en/blog/receipt-to-excel-guide).
+
 ## Development
 
 ```bash

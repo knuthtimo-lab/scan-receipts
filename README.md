@@ -72,7 +72,9 @@ This CLI is useful when OCR text already exists. For a complete workflow, Scan R
 - Track and organize business spending with the [expense tracker for freelancers](https://scan-receipts.app/en/expense-tracker-freelancers).
 - Compare the focused workflow with a full expense suite in the [Expensify alternative](https://scan-receipts.app/en/expensify-alternative) guide.
 - For German bookkeeping workflows, see the [Lexoffice alternative for receipt scanning](https://scan-receipts.app/en/lexoffice-alternative).
-- Learn how to turn a photo into a spreadsheet in the [receipt-to-Excel guide](https://scan-receipts.app/en/blog/receipt-to-excel-guide).
+- Learn how to turn a photo into a spreadsheet in the [receipt-to-Excel guide](https://scan-receipts.app/en/blog/receipt-to-excel-guide) (German guide & free template: [Kassenbon in Excel umwandeln](https://scan-receipts.app/de/blog/kassenbon-in-excel-umwandeln)).
+- Split mixed 7% / 19% receipts in the browser with the [mixed-rate VAT calculator](https://scan-receipts.app/en/vat-calculator) ([MwSt-Rechner DE](https://scan-receipts.app/de/mehrwertsteuer-rechner)).
+- Calculate business trip allowances and download `.xlsx` with the [travel expense calculator](https://scan-receipts.app/en/travel-expense-calculator) ([Reisekosten-Rechner DE](https://scan-receipts.app/de/reisekosten-rechner)).
 
 ## Development
 
